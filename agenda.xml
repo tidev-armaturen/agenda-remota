@@ -54,7 +54,16 @@
 <Ring>Default</Ring>
 <Group></Group>
 </DirectoryEntry>
-  
+
+<DirectoryEntry>
+<Name>Andre - SSMA</Name>
+<Telephone>(11) 4534-8773</Telephone>
+<Mobile>(11) 97521-6369</Mobile>
+<Other>8220</Other>
+<Ring>Default</Ring>
+<Group></Group>
+</DirectoryEntry>
+ 
 <DirectoryEntry>
 <Name>André Bitarães - Vendas Externas</Name>
 <Telephone></Telephone>
@@ -189,16 +198,7 @@
 <Ring>Default</Ring>
 <Group></Group>
 </DirectoryEntry>
-  
-<DirectoryEntry>
-<Name>Jonatha Silva - Qualidade</Name>
-<Telephone>(11) 4534-8785</Telephone>
-<Mobile>(11) 99648-6566</Mobile>
-<Other>8603</Other>
-<Ring>Default</Ring>
-<Group></Group>
-</DirectoryEntry>
-  
+   
 <DirectoryEntry>
 <Name>Eduardo Mansur - Vendas Externas</Name>
 <Telephone></Telephone>
@@ -389,19 +389,19 @@
 </DirectoryEntry>
 
 <DirectoryEntry>
-<Name>Josilene Santana - Contratos</Name>
-<Telephone>(11) 4534-8765</Telephone>
-<Mobile>(11) 99986-3477</Mobile>
-<Other>8140</Other>
+<Name>Jonatha Silva - Qualidade</Name>
+<Telephone>(11) 4534-8785</Telephone>
+<Mobile>(11) 99648-6566</Mobile>
+<Other>8603</Other>
 <Ring>Default</Ring>
 <Group></Group>
 </DirectoryEntry>
 
 <DirectoryEntry>
-<Name>Juli Mar - Contratos</Name>
-<Telephone>(11) 4534-8804</Telephone>
-<Mobile></Mobile>
-<Other>8146</Other>
+<Name>Josilene Santana - Contratos</Name>
+<Telephone>(11) 4534-8765</Telephone>
+<Mobile>(11) 99986-3477</Mobile>
+<Other>8140</Other>
 <Ring>Default</Ring>
 <Group></Group>
 </DirectoryEntry>
@@ -479,6 +479,15 @@
 </DirectoryEntry>
 
 <DirectoryEntry>
+<Name>Leticia - Contratos</Name>
+<Telephone>(11) 4534-8767</Telephone>
+<Mobile>(11) 95681-3644</Mobile>
+<Other>8142</Other>
+<Ring>Default</Ring>
+<Group></Group>
+</DirectoryEntry>
+
+<DirectoryEntry>
 <Name>Lucas Almeida - Processo - PCP</Name>
 <Telephone>(11) 4534-8821</Telephone>
 <Mobile></Mobile>
@@ -540,6 +549,15 @@
 <Ring>Default</Ring>
 <Group></Group>
 </DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Luiz Fernando - Contratos</Name>
+<Telephone>(11) 4534-8804</Telephone>
+<Mobile></Mobile>
+<Other>8146</Other>
+<Ring>Default</Ring>
+<Group></Group>
+</DirectoryEntry>
                  
 <DirectoryEntry>
 <Name>Maria - Limpeza</Name>
@@ -564,15 +582,6 @@
 <Telephone>(11) 4534-8771</Telephone>
 <Mobile></Mobile>
 <Other>8201</Other>
-<Ring>Default</Ring>
-<Group></Group>
-</DirectoryEntry>
-
-<DirectoryEntry>
-<Name>Marcela Barbieri - Contratos</Name>
-<Telephone>(11) 4534-8767</Telephone>
-<Mobile>(11) 95681-3644</Mobile>
-<Other>8142</Other>
 <Ring>Default</Ring>
 <Group></Group>
 </DirectoryEntry>
@@ -660,24 +669,6 @@
 </DirectoryEntry>
   
 <DirectoryEntry>
-<Name>Paulo Rodrigues - RH</Name>
-<Telephone>(11) 4534-8770</Telephone>
-<Mobile>(11) 95677-8017</Mobile>
-<Other>8200</Other>
-<Ring>Default</Ring>
-<Group></Group>
-</DirectoryEntry>
-
-<DirectoryEntry>
-<Name>Patricia Barbosa - SSMA</Name>
-<Telephone>(11) 4534-8774</Telephone>
-<Mobile></Mobile>
-<Other>8221</Other>
-<Ring>Default</Ring>
-<Group></Group>
-</DirectoryEntry>
-  
-<DirectoryEntry>
 <Name>Preparação - Montagem</Name>
 <Telephone>(11) 4534-8809</Telephone>
 <Mobile></Mobile>
@@ -748,7 +739,16 @@
 <Ring>Default</Ring>
 <Group></Group>
 </DirectoryEntry>
-    
+
+<DirectoryEntry>
+<Name>Rodrigo - SSMA</Name>
+<Telephone>(11) 4534-8774</Telephone>
+<Mobile></Mobile>
+<Other>8221</Other>
+<Ring>Default</Ring>
+<Group></Group>
+</DirectoryEntry>
+  
 <DirectoryEntry>
 <Name>Ronald Siciliano - Vendas Externas</Name>
 <Telephone></Telephone>
@@ -822,19 +822,19 @@
 </DirectoryEntry>
 
 <DirectoryEntry>
-<Name>Tulyo Straviotti - SSMA</Name>
-<Telephone>(11) 4534-8773</Telephone>
-<Mobile>(11) 97521-6369</Mobile>
-<Other>8220</Other>
-<Ring>Default</Ring>
-<Group></Group>
-</DirectoryEntry>
-  
-<DirectoryEntry>
 <Name>Usinagem - Usinagem</Name>
 <Telephone>(11) 4534-8812</Telephone>
 <Mobile></Mobile>
 <Other>8821</Other>
+<Ring>Default</Ring>
+<Group></Group>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Vago - RH</Name>
+<Telephone>(11) 4534-8770</Telephone>
+<Mobile>(11) 95677-8017</Mobile>
+<Other>8200</Other>
 <Ring>Default</Ring>
 <Group></Group>
 </DirectoryEntry>
